@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="src/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Tracker</title>
+  </head>
+  <body class="bg-gray-200 flex justify-center">
+    <div id="taskTracker" class="flex p-10 w-200 flex-col justify-center">
+      <h1 class="text-3xl text-gray-900 font-semibold font-mplus text-left">Task Tracker</h1>
+      <div id="inputContainer" class="relative">
+        <input 
+          id="inputDis"
+          type="text" 
+          placeholder="Input a task and press enter to create a task" 
+          class="bg-gray-100 rounded-2xl border-gray-900 border-3 w-full h-12 mt-2 font-mplus font-normal pl-3 pr-3">
+          <i id="inputButt" class="bi bi-arrow-left text-2xl absolute right-3 top-1/2  -translate-y-1/3 text-gray-900 transition-colors duration-300 ease-in-out  hover:bg-gray-900 hover:text-gray-200 w-10 text-center rounded-lg"></i>
+      </div>
+
+      <div class="mt-4 taskContainer">
+
+      </div>
+    </div>
+
+    <script src="src/script.js"></script>
+  </body>
+</html>
